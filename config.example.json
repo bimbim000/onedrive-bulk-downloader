@@ -1,0 +1,15 @@
+{
+  "source": {
+    "mode": "own_drive",
+    "start_path": ""
+  },
+  "download_dir": "./downloads/onedrive",
+  "manifest_path": "./downloads/onedrive/.manifest.json",
+  "log_file": "onedrive_bulk_downloader.log",
+  "verbose_console": false,
+  "graph_explorer_url": "https://developer.microsoft.com/en-us/graph/graph-explorer",
+  "ntfy_server": "https://ntfy.sh",
+  "ntfy_topic": "replace-with-a-unique-private-topic",
+  "max_parallel_downloads": 3,
+  "progress_notify_every_gb": 5
+}

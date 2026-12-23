@@ -1,0 +1,16 @@
+# Local configuration and credentials
+/config.json
+
+# Virtual environments and Python cache
+/venv/
+__pycache__/
+*.py[cod]
+
+# Download data and runtime files
+/downloads/
+*.partial
+*.log
+.manifest.json
+
+# Local OS metadata
+.DS_Store
